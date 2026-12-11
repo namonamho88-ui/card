@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-10",
-  "generatedAt": "2026-12-10T06:05:11.713Z",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T07:55:10.428Z",
   "data": [
     {
       "symbol": "005930",
       "name": "삼성전자",
       "sector": "반도체",
-      "price": 188200,
-      "change": 3.18,
+      "price": 176600,
+      "change": -5.51,
       "volume": "0",
       "marketCap": "-"
     },
@@ -15,8 +15,8 @@
       "symbol": "000660",
       "name": "SK하이닉스",
       "sector": "반도체",
-      "price": 1269000,
-      "change": 3.25,
+      "price": 1167000,
+      "change": -7.97,
       "volume": "0",
       "marketCap": "-"
     },
@@ -24,8 +24,8 @@
       "symbol": "373220",
       "name": "LG에너지솔루션",
       "sector": "2차전지",
-      "price": 341500,
-      "change": 2.71,
+      "price": 330000,
+      "change": -2.94,
       "volume": "0",
       "marketCap": "-"
     },
@@ -33,8 +33,8 @@
       "symbol": "207940",
       "name": "삼성바이오로직스",
       "sector": "바이오",
-      "price": 1460000,
-      "change": 2.1,
+      "price": 1442000,
+      "change": -1.23,
       "volume": "0",
       "marketCap": "-"
     },
@@ -42,8 +42,8 @@
       "symbol": "005380",
       "name": "현대차",
       "sector": "자동차",
-      "price": 278500,
-      "change": 1.46,
+      "price": 271000,
+      "change": -2.52,
       "volume": "0",
       "marketCap": "-"
     },
@@ -51,8 +51,8 @@
       "symbol": "006400",
       "name": "삼성SDI",
       "sector": "2차전지",
-      "price": 468000,
-      "change": 1.08,
+      "price": 454000,
+      "change": -4.02,
       "volume": "0",
       "marketCap": "-"
     },
@@ -60,8 +60,8 @@
       "symbol": "051910",
       "name": "LG화학",
       "sector": "화학",
-      "price": 260000,
-      "change": 0.78,
+      "price": 247500,
+      "change": -4.81,
       "volume": "0",
       "marketCap": "-"
     },
@@ -69,8 +69,8 @@
       "symbol": "035420",
       "name": "NAVER",
       "sector": "IT",
-      "price": 164800,
-      "change": 0.67,
+      "price": 159200,
+      "change": -3.22,
       "volume": "0",
       "marketCap": "-"
     },
@@ -78,8 +78,8 @@
       "symbol": "035720",
       "name": "카카오",
       "sector": "IT",
-      "price": 32000,
-      "change": 2.56,
+      "price": 30550,
+      "change": -4.53,
       "volume": "0",
       "marketCap": "-"
     },
@@ -87,8 +87,8 @@
       "symbol": "068270",
       "name": "셀트리온",
       "sector": "바이오",
-      "price": 221500,
-      "change": -0.23,
+      "price": 217000,
+      "change": -1.59,
       "volume": "0",
       "marketCap": "-"
     }
